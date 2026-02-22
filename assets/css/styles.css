@@ -1,0 +1,32 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    /* Includes padding and borders in element's total width/height calculation */
+    margin: 0;
+    /* Removes default margins from all elements */
+    padding: 0;
+    /* Removes default padding from all elements */
+}
+
+/* Optional: Additional common resets */
+ul,
+ol {
+    list-style: none;
+    /* Removes default bullets/numbers from lists */
+}
+
+img {
+    display: block;
+    /* Prevents extra space below images */
+    max-width: 100%;
+    /* Ensures images are responsive */
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+    /* Form elements inherit font styles from parent */
+}
